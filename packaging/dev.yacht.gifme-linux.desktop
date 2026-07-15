@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Gifme Linux
+Comment=Capture camera clips as GIFs
+Exec=gifme-linux
+TryExec=gifme-linux
+Icon=video-camera-symbolic
+Terminal=false
+Categories=Graphics;Utility;
+StartupNotify=true
+StartupWMClass=dev.yacht.gifme-linux

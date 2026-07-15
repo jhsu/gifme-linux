@@ -1,0 +1,17 @@
+[package]
+name = "gifme-linux"
+version = "0.1.0"
+edition = "2021"
+description = "A small Wayland-friendly camera-to-GIF utility"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+gstreamer = "0.23"
+gstreamer-app = "0.23"
+gtk4 = "0.9"
+libadwaita = { version = "0.7", features = ["v1_5"] }
+gif = "0.13"
+image = "0.25"
+glib = "0.20"
+
